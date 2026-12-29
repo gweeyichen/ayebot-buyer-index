@@ -14,7 +14,7 @@ URL = 'https://ayebot.com/data/buyer-index.json'
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 
 # Fields the source is known to carry. Anything else = refuse.
-SOURCE_TOP = {'generated', 'source_synced', 'register_unique_buyers', 'sectors', 'markets', 'cells', 'headline'}
+SOURCE_TOP = {'generated', 'source_synced', 'register_unique_buyers', 'sectors', 'markets', 'cells', 'headline', 'with_sector_and_market_coverage'}
 SOURCE_HEADLINE = {'unique', 'pe', 'strategic', 'listed',
                    'hq_countries', 'japan_hq', 'overseas_pct', 'hq_identifiable'}
 SOURCE_CELL = {'s1', 's1_stated', 's2', 's2_stated', 's3', 's3_stated', 's4', 's4_stated',

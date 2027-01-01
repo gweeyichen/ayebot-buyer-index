@@ -1,6 +1,6 @@
 # Ayebot Southeast Asia Buyer Index
 
-**The Ayebot Southeast Asia Buyer Index is an open monthly dataset of how many acquirers are mapped in each of 12 sectors across 6 Southeast Asian markets (Singapore, Malaysia, Indonesia, Thailand, Vietnam, Philippines). The December 2026 snapshot, dated 28 December 2026, comes from a register of 2,898 acquirers, of which 744 match at least one of the 12 sectors and cover at least one of the six markets. Only those 744 are counted in the sector and market cells. The smallest cell is Education in the Philippines (21 acquirers) and the largest is Industrial in Singapore (235).** It contains aggregate counts only. No buyer names, no deal data.
+**The Ayebot Southeast Asia Buyer Index is an open monthly dataset of how many acquirers are mapped in each of 12 sectors across 6 Southeast Asian markets (Singapore, Malaysia, Indonesia, Thailand, Vietnam, Philippines). The January 2027 snapshot, dated 1 January 2027, comes from a register of 2,904 acquirers, of which 748 match at least one of the 12 sectors and cover at least one of the six markets. Only those 748 are counted in the sector and market cells. The smallest cell is Education in the Philippines (21 acquirers) and the largest is Industrial in Singapore (237).** It contains aggregate counts only. No buyer names, no deal data.
 
 **Break in the series:** the counting rules changed on 25 December 2026. From December, records marked excluded, dead, defunct or duplicate, and records whose name is an email address, are left out, and unlisted and delisted companies are no longer counted as listed. The October and November snapshots were counted under the earlier rules and are left as published. The new rules lower the count; the rise from November reflects records added to the register, not growth in buyer demand.
 
@@ -30,12 +30,12 @@ Sector codes: `healthcare`, `beauty`, `consumer`, `fnb`, `education`, `logistics
 
 ### Headline fields (`data/*.json`)
 
-| Field | December 2026 | Meaning |
+| Field | January 2027 | Meaning |
 |---|---|---|
-| `register_unique_buyers` / `headline.unique` | 2,898 | De-duplicated acquirers on the register, including those in no sector and market cell |
+| `register_unique_buyers` / `headline.unique` | 2,904 | De-duplicated acquirers on the register, including those in no sector and market cell |
 | `headline.pe` | 501 | Of which private equity |
-| `headline.strategic` | 1,969 | Of which strategic (operating companies, including PE-backed operating companies) |
-| `headline.listed` | 355 | Of which flagged as listed companies |
+| `headline.strategic` | 1,975 | Of which strategic (operating companies, including PE-backed operating companies) |
+| `headline.listed` | 360 | Of which flagged as listed companies |
 
 Private equity and strategic are not exhaustive: family offices, pension and sovereign funds and unclassified buyers make up the remainder.
 
@@ -64,10 +64,10 @@ The source is one file, https://ayebot.com/data/buyer-index.json, which is the s
 ## Known limitations
 
 - The register is compiled by Ayebot from public sources and its own work. These counts are not a census of the market and are not independently audited.
-- Most records on the register are in no cell: 744 of 2,898 are in at least one (December 2026). The live file https://ayebot.com/data/buyer-index.json gives this figure as `with_sector_and_market_coverage`.
+- Most records on the register are in no cell: 748 of 2,904 are in at least one (January 2027). The live file https://ayebot.com/data/buyer-index.json gives this figure as `with_sector_and_market_coverage`.
 - A buyer's interest is its stated appetite. It is not a commitment, mandate or offer.
 - Sector and market matching uses keyword patterns on recorded text, so some buyers may be misclassified or missed.
-- Counts overlap between cells. One buyer can sit in many sectors and many markets, and region-wide and global mandates count in every market. Do not add the 72 cells together to get a number of buyers; for the number of distinct buyers behind the cells use 744 (December 2026; `with_sector_and_market_coverage` in the live file). `register_unique_buyers` is the whole register.
+- Counts overlap between cells. One buyer can sit in many sectors and many markets, and region-wide and global mandates count in every market. Do not add the 72 cells together to get a number of buyers; for the number of distinct buyers behind the cells use 748 (January 2027; `with_sector_and_market_coverage` in the live file). `register_unique_buyers` is the whole register.
 - A large share of the count in smaller markets comes from region-wide and global mandates rather than from buyers that name the market.
 - Buyer type and listed status are approximate classifications from recorded categories.
 - Fields on headquarters location are deliberately not published, because that part of the register is not accurate enough to release.
@@ -79,9 +79,9 @@ Monthly. Each month adds `data/YYYY-MM.*` and refreshes `data/latest.*`. Earlier
 
 ## How to cite
 
-> Ayebot (2026). *Ayebot Southeast Asia Buyer Index*, December 2026 snapshot. https://github.com/gweeyichen/ayebot-buyer-index
+> Ayebot (2026). *Ayebot Southeast Asia Buyer Index*, January 2027 snapshot. https://github.com/gweeyichen/ayebot-buyer-index
 
-Short form: "Ayebot (ayebot.com), Southeast Asia Buyer Index, December 2026." See `CITATION.cff`.
+Short form: "Ayebot (ayebot.com), Southeast Asia Buyer Index, January 2027." See `CITATION.cff`.
 
 ## Licence
 

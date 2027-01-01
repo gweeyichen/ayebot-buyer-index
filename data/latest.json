@@ -1,12 +1,12 @@
 {
- "snapshot_date": "2026-12-28",
+ "snapshot_date": "2027-01-01",
  "source": "https://ayebot.com/data/buyer-index.json",
- "register_unique_buyers": 2898,
+ "register_unique_buyers": 2904,
  "headline": {
-  "unique": 2898,
+  "unique": 2904,
   "pe": 501,
-  "strategic": 1969,
-  "listed": 355
+  "strategic": 1975,
+  "listed": 360
  },
  "sectors": {
   "healthcare": "Healthcare & medical",
